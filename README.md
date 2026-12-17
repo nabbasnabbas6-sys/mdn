@@ -2,6 +2,8 @@
 
 Site vitrine élégant pour une pâtisserie artisanale : en un clic, les clients écrivent sur **WhatsApp**, appellent la boutique ou la retrouvent sur **Instagram** et **Facebook**.
 
+🔗 **Voir en ligne :** [nabbasnabbas6-sys.github.io/mdn](https://nabbasnabbas6-sys.github.io/mdn/)
+
 <p align="center">
   <img src="docs/apercu.png" alt="Aperçu ordinateur" width="72%" />
   <img src="docs/apercu-mobile.png" alt="Aperçu mobile" width="22%" />
